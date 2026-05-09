@@ -39,6 +39,7 @@
   height: 0.5rem;
   border-radius: var(--radius-full);
   background-color: var(--color-primary-500);
+  box-shadow: 0 0 8px rgb(59 130 246 / 0.4);
 }
 
 .header__nav {

@@ -68,9 +68,15 @@
   flex-direction: column;
   gap: var(--space-4);
   padding: var(--space-8);
-  background-color: var(--color-surface);
+  background: linear-gradient(135deg, var(--color-surface), #f0f6ff);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-lg);
+  box-shadow: 0 4px 24px rgb(59 130 246 / 0.06);
+}
+
+[data-theme='dark'] .contact__form {
+  background: linear-gradient(135deg, var(--color-surface), #0f1f3d);
+  box-shadow: 0 4px 24px rgb(59 130 246 / 0.08);
 }
 
 .contact__success {
@@ -87,7 +93,7 @@
 .contact__success-title {
   font-size: var(--font-size-4xl);
   font-weight: var(--font-weight-bold);
-  color: var(--color-success);
+  color: var(--color-primary-500);
   margin: 0;
 }
 

@@ -58,9 +58,19 @@
 .about__period {
   font-size: var(--font-size-xs);
   font-weight: var(--font-weight-semibold);
-  color: var(--color-primary-500);
+  color: var(--color-primary-600);
   text-transform: uppercase;
   letter-spacing: 0.05em;
+  background: linear-gradient(135deg, var(--color-primary-100), #dbeafe);
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-sm);
+  display: inline-block;
+  width: fit-content;
+}
+
+[data-theme='dark'] .about__period {
+  background: linear-gradient(135deg, #1e3a5f, #1a2744);
+  color: #93b4e8;
 }
 
 .about__role {

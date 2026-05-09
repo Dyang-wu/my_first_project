@@ -11,7 +11,7 @@
 }
 
 .card--clickable:hover {
-  box-shadow: var(--shadow-lg);
+  box-shadow: 0 12px 32px rgb(59 130 246 / 0.15);
   transform: translateY(-4px);
   border-color: var(--color-primary-300);
 }

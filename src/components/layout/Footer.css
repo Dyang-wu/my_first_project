@@ -1,7 +1,11 @@
 .footer {
   border-top: 1px solid var(--color-border);
-  background-color: var(--color-bg-secondary);
+  background: linear-gradient(180deg, var(--color-bg-secondary), #dce8ff);
   padding: var(--space-12) var(--space-6);
+}
+
+[data-theme='dark'] .footer {
+  background: linear-gradient(180deg, var(--color-bg-secondary), #0a1930);
 }
 
 .footer__inner {
