@@ -1,0 +1,94 @@
+.about__hero {
+  max-width: var(--max-width-container);
+  margin: 0 auto;
+  padding: var(--space-16) var(--space-6) var(--space-8);
+  text-align: center;
+}
+
+.about__title {
+  font-size: var(--font-size-5xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  margin: 0 0 var(--space-4);
+}
+
+.about__intro {
+  font-size: var(--font-size-lg);
+  color: var(--color-text-secondary);
+  max-width: 64ch;
+  margin: 0 auto;
+  line-height: var(--line-height-relaxed);
+}
+
+.about__content {
+  max-width: var(--max-width-container);
+  margin: 0 auto;
+  padding: 0 var(--space-6) var(--space-16);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-12);
+}
+
+.about__heading {
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-primary);
+  margin: 0 0 var(--space-4);
+}
+
+.about__bio p {
+  font-size: var(--font-size-base);
+  color: var(--color-text-secondary);
+  line-height: var(--line-height-relaxed);
+  margin-bottom: var(--space-4);
+}
+
+.about__timeline-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.about__timeline-card .card__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.about__period {
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-primary-500);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.about__role {
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.about__company {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-tertiary);
+}
+
+.about__desc {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  line-height: var(--line-height-relaxed);
+  margin-top: var(--space-2);
+}
+
+@media (max-width: 768px) {
+  .about__content {
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+  }
+
+  .about__title {
+    font-size: var(--font-size-3xl);
+  }
+}
