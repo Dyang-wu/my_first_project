@@ -1,0 +1,180 @@
+.heatmap {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.heatmap--loading {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 3px;
+}
+
+.heatmap__skeleton {
+  width: 12px;
+  height: 12px;
+  background: var(--color-border);
+  border-radius: 2px;
+  animation: heatmap-pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes heatmap-pulse {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 0.8; }
+}
+
+.heatmap--error {
+  align-items: center;
+  gap: var(--space-3);
+  color: var(--color-text-tertiary);
+  font-size: var(--font-size-sm);
+}
+
+.heatmap--error a {
+  color: var(--color-primary-500);
+}
+
+.heatmap__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.heatmap__total {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-primary);
+}
+
+.heatmap__username {
+  font-size: var(--font-size-xs);
+  color: var(--color-primary-500);
+  text-decoration: none;
+}
+
+.heatmap__grid-wrap {
+  overflow-x: auto;
+  padding-bottom: var(--space-2);
+}
+
+.heatmap__months {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.heatmap__day-labels {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin-right: 2px;
+  padding-top: 14px;
+}
+
+.heatmap__day-label {
+  font-size: 9px;
+  color: var(--color-text-tertiary);
+  height: 12px;
+  line-height: 12px;
+  display: flex;
+  align-items: center;
+}
+
+.heatmap__grid {
+  display: flex;
+  flex-direction: column;
+}
+
+.heatmap__month-row {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 12px;
+  gap: 3px;
+  margin-bottom: 2px;
+}
+
+.heatmap__month-label {
+  font-size: 9px;
+  color: var(--color-text-tertiary);
+  margin-bottom: 2px;
+}
+
+.heatmap__weeks {
+  display: flex;
+  gap: 3px;
+}
+
+.heatmap__week {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.heatmap__day {
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+}
+
+.heatmap__day--level-0 {
+  background-color: var(--color-border);
+}
+
+.heatmap__day--level-1 {
+  background-color: #93c5fd;
+}
+
+.heatmap__day--level-2 {
+  background-color: #60a5fa;
+}
+
+.heatmap__day--level-3 {
+  background-color: #3b82f6;
+}
+
+.heatmap__day--level-4 {
+  background-color: #1d4ed8;
+}
+
+[data-theme='dark'] .heatmap__day--level-0 {
+  background-color: #1e3a5f;
+}
+
+[data-theme='dark'] .heatmap__day--level-1 {
+  background-color: #1d4ed8;
+}
+
+[data-theme='dark'] .heatmap__day--level-2 {
+  background-color: #2563eb;
+}
+
+[data-theme='dark'] .heatmap__day--level-3 {
+  background-color: #3b82f6;
+}
+
+[data-theme='dark'] .heatmap__day--level-4 {
+  background-color: #60a5fa;
+}
+
+.heatmap__legend {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  justify-content: flex-end;
+  margin-top: var(--space-2);
+}
+
+.heatmap__legend-cell {
+  display: inline-block;
+}
+
+.heatmap__legend-label {
+  font-size: 9px;
+  color: var(--color-text-tertiary);
+}
+
+@media (max-width: 640px) {
+  .heatmap__grid-wrap {
+    max-width: 100%;
+  }
+}

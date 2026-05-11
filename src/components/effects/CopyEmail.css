@@ -1,0 +1,37 @@
+.copy-email {
+  cursor: pointer;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 2px 4px;
+  border-radius: var(--radius-sm);
+  transition: background-color var(--transition-fast);
+  user-select: all;
+}
+
+.copy-email:hover {
+  background-color: var(--color-primary-50);
+}
+
+[data-theme='dark'] .copy-email:hover {
+  background-color: var(--color-primary-900);
+}
+
+.copy-email__badge {
+  font-size: var(--font-size-xs);
+  color: #fff;
+  background-color: var(--color-primary-500);
+  padding: 1px 8px;
+  border-radius: var(--radius-full);
+  opacity: 0;
+  transform: translateX(-4px) scale(0.9);
+  transition: all 0.25s ease;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+.copy-email__badge--show {
+  opacity: 1;
+  transform: translateX(0) scale(1);
+}

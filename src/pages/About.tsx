@@ -1,4 +1,6 @@
 import { Card, CardBody } from '../components/ui/Card';
+import { ScrollReveal } from '../components/effects/ScrollReveal';
+import { GitHubHeatmap } from '../components/effects/GitHubHeatmap';
 import './About.css';
 
 const experience = [
@@ -26,45 +28,60 @@ export function About() {
   return (
     <main className="about">
       <section className="about__hero">
-        <h1 className="about__title">关于我</h1>
-        <p className="about__intro">
-          我是一名人工智能学院机器人工程专业的大三学生，专注于嵌入式系统开发、硬件控制与机器视觉。
-          热衷于将控制理论与实际物理硬件相结合，致力于在人工智能与机器人领域不断探索与成长。
-        </p>
+        <ScrollReveal>
+          <h1 className="about__title">关于我</h1>
+          <p className="about__intro">
+            我是一名人工智能学院机器人工程专业的大三学生，专注于嵌入式系统开发、硬件控制与机器视觉。
+            热衷于将控制理论与实际物理硬件相结合，致力于在人工智能与机器人领域不断探索与成长。
+          </p>
+        </ScrollReveal>
+      </section>
+
+      <section className="about__github">
+        <ScrollReveal>
+          <h2 className="about__heading">GitHub 活动</h2>
+          <GitHubHeatmap />
+        </ScrollReveal>
       </section>
 
       <section className="about__content">
-        <div className="about__bio">
-          <h2 className="about__heading">我的理念</h2>
-          <p>
-            我相信"软硬结合"是通往未来的钥匙。在技术上，我不仅追求代码逻辑的美感和算法
-            （如 PID、矩阵卷积）的严谨性，更看重它们在真实物理世界中的落地与执行。
-          </p>
-          <p>
-            在工程实践中，我注重底层理解与系统思维。无论是 STM32 裸机开发还是树莓派上
-            的视觉应用，我都致力于打通从硬件寄存器到上层算法的完整链路。
-          </p>
-          <p>
-            在生活中，我也将这种"优化算法"应用于自身——从英语能力的提升到个人体态、
-            神态的日常改善，始终保持对自我成长的极致追求，并为未来的考研深造积蓄力量。
-          </p>
-        </div>
-
-        <div className="about__timeline">
-          <h2 className="about__heading">经历</h2>
-          <div className="about__timeline-list">
-            {experience.map((item) => (
-              <Card key={item.company} className="about__timeline-card">
-                <CardBody>
-                  <span className="about__period">{item.period}</span>
-                  <h3 className="about__role">{item.role}</h3>
-                  <span className="about__company">{item.company}</span>
-                  <p className="about__desc">{item.description}</p>
-                </CardBody>
-              </Card>
-            ))}
+        <ScrollReveal direction="left">
+          <div className="about__bio">
+            <h2 className="about__heading">我的理念</h2>
+            <p>
+              我相信"软硬结合"是通往未来的钥匙。在技术上，我不仅追求代码逻辑的美感和算法
+              （如 PID、矩阵卷积）的严谨性，更看重它们在真实物理世界中的落地与执行。
+            </p>
+            <p>
+              在工程实践中，我注重底层理解与系统思维。无论是 STM32 裸机开发还是树莓派上
+              的视觉应用，我都致力于打通从硬件寄存器到上层算法的完整链路。
+            </p>
+            <p>
+              在生活中，我也将这种"优化算法"应用于自身——从英语能力的提升到个人体态、
+              神态的日常改善，始终保持对自我成长的极致追求，并为未来的考研深造积蓄力量。
+            </p>
           </div>
-        </div>
+        </ScrollReveal>
+
+        <ScrollReveal direction="right">
+          <div className="about__timeline">
+            <h2 className="about__heading">经历</h2>
+            <div className="about__timeline-list">
+              {experience.map((item, i) => (
+                <ScrollReveal key={item.company} delay={i * 0.12}>
+                  <Card className="about__timeline-card">
+                    <CardBody>
+                      <span className="about__period">{item.period}</span>
+                      <h3 className="about__role">{item.role}</h3>
+                      <span className="about__company">{item.company}</span>
+                      <p className="about__desc">{item.description}</p>
+                    </CardBody>
+                  </Card>
+                </ScrollReveal>
+              ))}
+            </div>
+          </div>
+        </ScrollReveal>
       </section>
     </main>
   );

@@ -10,10 +10,28 @@
   cursor: pointer;
 }
 
-.card--clickable:hover {
-  box-shadow: 0 12px 32px rgb(59 130 246 / 0.15);
-  transform: translateY(-4px);
-  border-color: var(--color-primary-300);
+.home__project-card {
+  perspective: 800px;
+  background: transparent;
+  border: none;
+  overflow: visible;
+}
+
+.home__project-card > .card__body {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  transform-style: preserve-3d;
+}
+
+.home__project-card:hover > .card__body {
+  transform: rotateX(2deg) rotateY(-3deg) translateY(-4px);
+  box-shadow: 0 20px 40px rgb(37 99 235 / 0.15);
+}
+
+[data-theme='dark'] .home__project-card:hover > .card__body {
+  box-shadow: 0 20px 40px rgb(37 99 235 / 0.2);
 }
 
 .card__body {

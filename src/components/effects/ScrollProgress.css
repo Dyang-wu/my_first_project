@@ -1,0 +1,13 @@
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--color-primary-400), var(--color-primary-600), #818cf8);
+  z-index: 200;
+  transition: width 0.1s linear;
+}
+
+[data-theme='dark'] .scroll-progress {
+  background: linear-gradient(90deg, #60a5fa, #818cf8, #a78bfa);
+}

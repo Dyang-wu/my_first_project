@@ -1,0 +1,90 @@
+.terminal {
+  background-color: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  font-family: var(--font-family-mono);
+  box-shadow: 0 8px 32px rgb(0 0 0 / 0.3);
+}
+
+.terminal__header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  background-color: #161b22;
+  border-bottom: 1px solid #30363d;
+}
+
+.terminal__dot {
+  width: 12px;
+  height: 12px;
+  border-radius: var(--radius-full);
+}
+
+.terminal__dot--red {
+  background-color: #ff5f56;
+}
+
+.terminal__dot--yellow {
+  background-color: #ffbd2e;
+}
+
+.terminal__dot--green {
+  background-color: #27c93f;
+}
+
+.terminal__title {
+  margin-left: var(--space-3);
+  font-size: var(--font-size-xs);
+  color: #8b949e;
+}
+
+.terminal__body {
+  padding: var(--space-4);
+  max-height: 340px;
+  overflow-y: auto;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.terminal__body::-webkit-scrollbar {
+  width: 6px;
+}
+
+.terminal__body::-webkit-scrollbar-track {
+  background: #0d1117;
+}
+
+.terminal__body::-webkit-scrollbar-thumb {
+  background: #30363d;
+  border-radius: 3px;
+}
+
+.terminal__line {
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+.terminal__line--cmd {
+  color: #58a6ff;
+}
+
+.terminal__line--output {
+  color: #8b949e;
+  margin-left: var(--space-2);
+}
+
+.terminal__cursor {
+  color: #58a6ff;
+  font-weight: var(--font-weight-bold);
+}
+
+.terminal__cursor--blink {
+  animation: terminal-blink 1s step-end infinite;
+}
+
+@keyframes terminal-blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}

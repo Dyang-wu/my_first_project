@@ -3,11 +3,16 @@
   top: 0;
   z-index: 100;
   height: var(--header-height);
-  background-color: var(--color-bg);
-  border-bottom: 1px solid var(--color-border);
+  background-color: rgb(from var(--color-bg) r g b / 0.7);
+  border-bottom: 1px solid transparent;
   backdrop-filter: blur(12px);
-  background-color: rgb(from var(--color-bg) r g b / 0.85);
-  transition: background-color var(--transition-normal);
+  transition: all var(--transition-normal);
+}
+
+.header--scrolled {
+  border-bottom-color: var(--color-border);
+  background-color: rgb(from var(--color-bg) r g b / 0.9);
+  box-shadow: 0 1px 8px rgb(37 99 235 / 0.06);
 }
 
 .header__inner {
